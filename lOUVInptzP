@@ -1,0 +1,12 @@
+import random
+
+colors = ['red', 'blue', 'green', 'yellow']
+shapes = ['circle', 'square', 'triangle']
+fruits = ['apple', 'banana', 'orange', 'grape']
+
+for i in range(10):
+    color = random.choice(colors)
+    shape = random.choice(shapes)
+    fruit = random.choice(fruits)
+
+    print(f"A {color} {shape} looks like a {fruit}")
